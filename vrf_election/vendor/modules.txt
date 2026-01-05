@@ -1,0 +1,17 @@
+# github.com/bwesterb/go-ristretto v1.2.3
+## explicit; go 1.13
+github.com/bwesterb/go-ristretto
+github.com/bwesterb/go-ristretto/edwards25519
+# github.com/r2ishiguro/vrf v0.0.0-20180716233122-192de52975eb
+## explicit
+github.com/r2ishiguro/vrf/go/vrf_ed25519
+github.com/r2ishiguro/vrf/go/vrf_ed25519/edwards25519
+# github.com/yahoo/coname v0.0.0-20170609175141-84592ddf8673
+## explicit
+# golang.org/x/crypto v0.39.0
+## explicit; go 1.23.0
+golang.org/x/crypto/ed25519
+golang.org/x/crypto/sha3
+# golang.org/x/sys v0.33.0
+## explicit; go 1.23.0
+golang.org/x/sys/cpu
